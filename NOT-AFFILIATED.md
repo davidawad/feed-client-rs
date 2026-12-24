@@ -1,0 +1,1 @@
+feed-client-rs is an independent, unofficial client library. It is not affiliated with, endorsed by, or sponsored by any feed publisher. All trademarks and names belong to their owners and are used only to identify the service the library talks to. No upstream data is redistributed by this repository; fixtures are synthetic. Users must follow the provider's terms of use.
